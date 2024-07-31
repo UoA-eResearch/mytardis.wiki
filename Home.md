@@ -5,6 +5,10 @@
 
 [Django storages](https://github.com/jschneier/django-storages)
 
+## Hacksoft
+
+[Django Style Guide](https://github.com/HackSoftware/Django-Styleguide)
+
 ## UoA MyTardis related
 
 [Ingestion scripts](https://github.com/UoA-eResearch/mytardis_ingestion)
